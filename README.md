@@ -2,9 +2,15 @@
 
 Audio-only horror that uses the player's own room. About five minutes, black screen, headphones (wired is best) and a microphone.
 
+**Play: https://black-sys-dot.github.io/psychosis/** (press any key to start, **Esc** to stop)
+
+The first version, The Other Voice, is at https://black-sys-dot.github.io/psychosis/v1/
+
+To run it locally:
+
     python3 -m http.server 8642 --bind 127.0.0.1
 
-Open http://localhost:8642 and press any key. **Esc** stops it. The first version, The Other Voice, is at http://localhost:8642/v1/
+then open http://localhost:8642
 
 The microphone is live the whole time. Everything stays in memory in the browser: nothing is saved or sent.
 
