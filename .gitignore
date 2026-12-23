@@ -1,0 +1,11 @@
+# secrets and local settings
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.claude/
+# build and preview output
+node_modules/
+audio/sfx-preview/
+.DS_Store

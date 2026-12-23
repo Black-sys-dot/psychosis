@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark">
+<title>psychosis</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; }
+  #line { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1.2em; padding: 2em; text-align: center; color: #9a9a9a; font: 400 16px/1.5 Georgia, serif; }
+  #line p { margin: 0; transition: opacity .25s; }
+  #line small { font-size: 13px; color: #7a7a7a; max-width: 36em; }
+  .playing { cursor: none; }
+</style>
+</head>
+<body>
+<div id="line" role="status">
+  <p id="main">loading</p>
+  <small id="more">Horror, about five minutes, with one loud sound. Wired headphones work best.<br>
+  It listens to your room the whole time. Nothing is saved or sent. Esc stops it.</small>
+</div>
+<script type="module" src="room/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="color-scheme" content="dark">
+<title>psychosis</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; touch-action: none;
+    user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  #line { position: fixed; inset: 0; display: grid; place-content: center; gap: 1.1em; padding: 2em; text-align: center;
+    color: #8a8a8a; font: 400 15px/1.5 Georgia, serif; transition: opacity 1.8s; }
+  #line p { margin: 0; }
+  #line small { font-size: 13px; color: #767676; max-width: 34em; }
+  .playing #line { opacity: 0; }
+  .playing { cursor: none; }
+</style>
+</head>
+<body>
+<div id="line" role="status">
+  <p id="main">loading</p>
+  <small id="more">Horror. Whispers, sudden sounds, and themes of losing trust in your own mind.<br>
+  It asks for your microphone once. Your voice stays on this device, and you can say no. Esc stops it.</small>
+</div>
+<script type="module" src="../src/main.js"></script>
+</body>
+</html>
